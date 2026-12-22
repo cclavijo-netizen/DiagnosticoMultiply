@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Calificador Multiply · ENSŌ | Encuentra la letra que frena tus ventas</title>
+    <meta
+      name="description"
+      content="Escribe el dominio de tu empresa y califícalo contra las ocho letras de Multiply, la metodología de ventas de ENSŌ. Gratis, en dos minutos, con un reporte de qué arreglar primero."
+    />
+    <meta name="theme-color" content="#191919" />
+    <meta property="og:title" content="Calificador Multiply · ENSŌ" />
+    <meta
+      property="og:description"
+      content="Califica tu dominio contra las ocho letras de Multiply y encuentra tu cuello de botella comercial."
+    />
+    <meta property="og:type" content="website" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <!-- Íconos (un solo set, trazo 1,75) -->
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true" focusable="false">
+      <defs>
+        <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.25" /><path d="m8 12.25 2.75 2.75L16 9.5" /></symbol>
+        <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.25" /><path d="m9 9 6 6M15 9l-6 6" /></symbol>
+        <symbol id="i-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.25" /><path d="M8.5 12h7" /></symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></symbol>
+        <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2" /><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" /></symbol>
+        <symbol id="i-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 0 0 6.36 0l3-3a4.5 4.5 0 0 0-6.36-6.36l-1 1" /><path d="M14 10a4.5 4.5 0 0 0-6.36 0l-3 3a4.5 4.5 0 0 0 6.36 6.36l1-1" /></symbol>
+        <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14" /></symbol>
+        <symbol id="i-refresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3" /><path d="M19.5 4.5v4h-4" /></symbol>
+        <symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 2.75 19.5h18.5L12 4Z" /><path d="M12 10v4M12 17v.01" /></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="2" /><path d="m4 7 8 6 8-6" /></symbol>
+      </defs>
+    </svg>
+
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="#inicio" aria-label="ENSŌ, ir al inicio">
+          <!-- Logo oficial: copia marca/logo.png del kit de ENSŌ a assets/logo.png -->
+          <img class="brand-logo" src="assets/logo.png" alt="" width="114" height="58" />
+          <span class="brand-word" aria-hidden="true">ensō</span>
+          <span class="brand-tag">Calificador Multiply</span>
+        </a>
+        <nav class="site-nav" aria-label="Principal">
+          <a class="nav-link" href="#metodologia">Metodología</a>
+          <a class="nav-link" href="#frentes">Cómo se conecta</a>
+          <a class="nav-link" href="#proceso">Proceso</a>
+          <a class="nav-link" href="#preguntas">Preguntas</a>
+          <a class="btn btn-secondary btn-sm" href="#inicio" data-focus-domain>Calificar mi dominio</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <!-- Héroe ----------------------------------------------------------- -->
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">Diagnóstico Multiply · gratis</span>
+            <h1 id="hero-title">Encuentra la letra que frena tus ventas.</h1>
+            <p class="lead">
+              Escribe el dominio de tu empresa. Revisamos tu sitio contra las ocho letras de Multiply, la metodología de
+              ENSŌ, y te decimos por dónde empezar. Dos minutos, sin registro.
+            </p>
+
+            <form class="grade-form" id="grade-form" novalidate>
+              <label for="domain">Dominio de tu empresa</label>
+              <div class="field-row">
+                <span class="field-prefix" aria-hidden="true">https://</span>
+                <input
+                  id="domain"
+                  name="domain"
+                  type="text"
+                  inputmode="url"
+                  autocomplete="url"
+                  autocapitalize="off"
+                  spellcheck="false"
+                  placeholder="tuempresa.com"
+                  aria-describedby="domain-help domain-error"
+                  required
+                />
+                <button class="btn btn-primary" type="submit" id="grade-submit">
+                  Calificar mi dominio
+                  <svg aria-hidden="true"><use href="#i-arrow" /></svg>
+                </button>
+              </div>
+              <p class="field-error" id="domain-error" role="alert"></p>
+              <div class="field-help" id="domain-help">
+                <span>Prueba con:</span>
+                <button type="button" class="chip" data-try="hubspot.com">hubspot.com</button>
+                <button type="button" class="chip" data-try="stripe.com">stripe.com</button>
+                <button type="button" class="chip" data-try="notion.so">notion.so</button>
+              </div>
+            </form>
+
+            <p class="trust">
+              <svg aria-hidden="true"><use href="#i-lock" /></svg>
+              Solo leemos páginas públicas, nunca enviamos formularios y tu reporte vive en tu navegador.
+            </p>
+          </div>
+
+          <!-- Protagonista: el reporte real, con datos de ejemplo -->
+          <aside class="preview" aria-label="Ejemplo de reporte">
+            <div class="preview-top">
+              <span>tuempresa.com</span>
+              <span class="preview-badge">Ejemplo</span>
+            </div>
+            <div class="preview-score">
+              <div class="ring" data-ring="58" data-size="112">
+                <div class="ring-value"><strong>58</strong><small>/ 100</small></div>
+              </div>
+              <div>
+                <h3>En construcción</h3>
+                <p>Hay piezas, falta que se hablen entre sí.</p>
+              </div>
+            </div>
+            <div class="preview-bars" aria-hidden="true">
+              <div class="pbar"><b>M</b><div class="track"><i style="width: 40%"></i></div><span>40</span></div>
+              <div class="pbar"><b>U</b><div class="track"><i style="width: 72%"></i></div><span>72</span></div>
+              <div class="pbar"><b>L</b><div class="track"><i style="width: 65%"></i></div><span>65</span></div>
+              <div class="pbar"><b>T</b><div class="track"><i style="width: 70%"></i></div><span>70</span></div>
+              <div class="pbar"><b>I</b><div class="track"><i style="width: 55%"></i></div><span>55</span></div>
+              <div class="pbar is-focus"><b>P</b><div class="track"><i class="is-accent" style="width: 31%"></i></div><span>31</span></div>
+              <div class="pbar"><b>L</b><div class="track"><i style="width: 60%"></i></div><span>60</span></div>
+              <div class="pbar"><b>Y</b><div class="track"><i style="width: 68%"></i></div><span>68</span></div>
+            </div>
+            <div class="preview-foot">
+              <div>
+                <strong>Tu cuello de botella: Pipeline.</strong>
+                <span>Nadie sabe cuántas oportunidades hay ni quién las tiene.</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Diagnóstico (aparece al calificar) ------------------------------- -->
+      <section class="diag" id="diagnostico" aria-live="polite" hidden>
+        <div class="container" id="diag-root"></div>
+      </section>
+
+      <!-- Problema -------------------------------------------------------- -->
+      <section class="section" aria-labelledby="problema-title">
+        <div class="container problem-grid">
+          <div class="reveal">
+            <span class="eyebrow">El punto de partida</span>
+            <h2 id="problema-title" style="margin-top: 16px">No es falta de talento. Es falta de sistema.</h2>
+            <p class="lead">
+              Si todavía eres el vendedor principal de tu empresa, ya lo sabes: cuando tú paras, las ventas paran. Casi
+              siempre pasa una de estas tres cosas.
+            </p>
+          </div>
+          <div class="reveal">
+            <ol class="symptoms">
+              <li>Contrataste gente o una agencia, y no funcionó.</li>
+              <li>Te llegan leads, pero no se cierran.</li>
+              <li>Pagas herramientas que nadie en el equipo usa.</li>
+            </ol>
+            <p class="symptoms-close">
+              Las tres tienen la misma raíz: <strong>piezas sueltas en vez de un sistema.</strong> Multiply ordena esas
+              piezas en ocho letras para que veas cuál está rota y empieces por ahí.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Metodología ----------------------------------------------------- -->
+      <section class="section" id="metodologia" aria-labelledby="metodo-title">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">La metodología</span>
+            <h2 id="metodo-title">Simplifica, luego <span class="accent">multiplica.</span></h2>
+            <p class="lead">
+              Multiply es el sistema con el que ENSŌ instala ventas predecibles. Ocho letras, cada una con la pregunta que
+              responde. Al lado, lo que el calificador revisa en tu sitio para cada una.
+            </p>
+          </div>
+          <div class="letters" id="letters-list"></div>
+        </div>
+      </section>
+
+      <!-- Frentes --------------------------------------------------------- -->
+      <section class="section" id="frentes" aria-labelledby="frentes-title">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Atraer · Convertir · Crecer</span>
+            <h2 id="frentes-title">Cómo se conectan los ocho frentes.</h2>
+            <p class="lead">
+              No son ocho proyectos. Es un solo motor: la IA atraviesa todo, tus herramientas sostienen la base y los
+              datos cierran el ciclo.
+            </p>
+          </div>
+
+          <div class="engine reveal" role="list">
+            <div class="engine-band top" role="listitem">
+              <span class="big" aria-hidden="true">M</span>
+              <h3>Multiplicar</h3>
+              <p>La IA atraviesa todo: agentes en cada función y una persona que aprueba para mantener el criterio.</p>
+            </div>
+
+            <div class="engine-col" role="listitem">
+              <span class="stage">Atraer</span>
+              <h3>Marketing</h3>
+              <p>Responde por conversaciones nuevas.</p>
+              <div class="engine-letters">
+                <span><b>U</b>Ubicar</span>
+                <span><b>L</b>Lanzar demanda</span>
+              </div>
+            </div>
+            <div class="engine-col" role="listitem">
+              <span class="stage">Convertir</span>
+              <h3>Ventas</h3>
+              <p>Responde por oportunidades y cierre.</p>
+              <div class="engine-letters">
+                <span><b>T</b>Tesis de valor</span>
+                <span><b>P</b>Pipeline</span>
+              </div>
+            </div>
+            <div class="engine-col" role="listitem">
+              <span class="stage">Crecer</span>
+              <h3>Customer success</h3>
+              <p>Responde por retención y expansión.</p>
+              <div class="engine-letters">
+                <span><b>L</b>Lealtad</span>
+              </div>
+            </div>
+
+            <div class="engine-band bottom" role="listitem">
+              <span class="big" aria-hidden="true">I</span>
+              <h3>Integrar</h3>
+              <p>CRM, correo, chat y datos conectados: una sola fuente de verdad para todo el ciclo.</p>
+            </div>
+
+            <div class="engine-side" role="listitem">
+              <span class="big" aria-hidden="true">Y</span>
+              <h3>Yield · Rendimiento</h3>
+              <p>Mide cada frente y decide dónde reinvertir.</p>
+              <span class="loop">Cierra el ciclo y vuelve a empezar.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Proceso --------------------------------------------------------- -->
+      <section class="section" id="proceso" aria-labelledby="proceso-title">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Desde que firmas</span>
+            <h2 id="proceso-title">No es una receta igual para todos.</h2>
+            <p class="lead">
+              Primero encontramos dónde se rompe tu proceso y ahí ponemos el tiempo. El calificador es la versión rápida
+              del paso uno.
+            </p>
+          </div>
+
+          <ol class="steps reveal">
+            <li class="step">
+              <span class="when">Semanas 1 y 2</span>
+              <span class="num">01</span>
+              <h3>Diagnóstico</h3>
+              <p>Revisamos tu proceso contra las ocho letras y encontramos cuál está rota.</p>
+              <div class="win"><span>Lo que ves</span>La letra a resolver y de dónde sale el número.</div>
+            </li>
+            <li class="step">
+              <span class="when">Semanas 1 y 2</span>
+              <span class="num">02</span>
+              <h3>La base de ENSŌ <span class="tag is-accent">M · I · Y</span></h3>
+              <p>Instalamos ENSŌ con sus agentes, lo conectamos a tus herramientas y armamos tu tablero.</p>
+              <div class="win"><span>Lo que ves</span>Tu tablero en vivo y tu primera victoria, en dos semanas.</div>
+            </li>
+            <li class="step is-focus">
+              <span class="when">Día 1 al 60 o menos</span>
+              <span class="num">03</span>
+              <h3>Tu cuello de botella</h3>
+              <p>Ponemos el tiempo en la letra rota: Ubicar, Lanzar demanda, Tesis de valor, Pipeline o Lealtad.</p>
+              <div class="win"><span>Lo que ves</span>Día 30: la victoria acordada, con número.</div>
+            </li>
+            <li class="step">
+              <span class="when">Mes a mes</span>
+              <span class="num">04</span>
+              <h3>Segundo diagnóstico</h3>
+              <p>Resuelta una letra, aparece el siguiente cuello de botella. Volvemos a medir y seguimos.</p>
+              <div class="win"><span>Lo que ves</span>El siguiente número a mover, sin permanencia.</div>
+            </li>
+          </ol>
+
+          <div class="guarantee reveal">
+            <span class="big">Día 30</span>
+            <p>
+              <strong>Garantía sobre lo que controlamos:</strong> si al día 30 no ves funcionando la victoria que
+              acordamos, seguimos sin costo hasta lograrla.
+            </p>
+            <div class="facts">
+              <div><b>4 meses</b><span>de acompañamiento</span></div>
+              <div><b>≤ 60 días</b><span>primeros resultados</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Lo que no somos ------------------------------------------------- -->
+      <section class="section" aria-labelledby="nosomos-title">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Para que no haya confusión</span>
+            <h2 id="nosomos-title">Primero, lo que no somos.</h2>
+          </div>
+          <div class="versus reveal">
+            <div class="col-no">
+              <h3><svg aria-hidden="true"><use href="#i-x" /></svg>No somos</h3>
+              <ul>
+                <li><b>Una consultoría</b><span>No te dejamos un documento. Lo que diseñamos queda funcionando.</span></li>
+                <li><b>Otro software</b><span>Conectamos las herramientas que ya pagas.</span></li>
+                <li><b>Un curso de IA</b><span>No te enseñamos a armar agentes. Los dejamos instalados.</span></li>
+              </ul>
+            </div>
+            <div class="col-si">
+              <h3><svg aria-hidden="true" style="color: var(--accent)"><use href="#i-check" /></svg>Somos</h3>
+              <ul>
+                <li><b>Un sistema comercial instalado</b><span>Agentes que preparan el trabajo. Tu equipo decide y vende.</span></li>
+                <li><b>Construido con lo que ya saben</b><span>El diagnóstico sale de entrevistas a tu gente.</span></li>
+                <li><b>Que se queda contigo</b><span>Te acompañamos con tecnología, conocimiento y comunidad, así el sistema se queda en tu empresa.</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Datos del mercado ---------------------------------------------- -->
+      <section class="section" id="mercado" aria-labelledby="mercado-title">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Por qué importa</span>
+            <h2 id="mercado-title">Lo que dicen los datos.</h2>
+            <p class="lead">Cuatro estudios grandes, y la letra de Multiply que mueve cada número.</p>
+          </div>
+          <div class="stats reveal">
+            <div class="stat">
+              <span class="num">42 h</span>
+              <p>tarda en promedio una empresa en responder un lead nuevo. El 23 % nunca responde.</p>
+              <span class="letter-link">P · Pipeline</span>
+              <cite>Harvard Business Review · 2.241 empresas</cite>
+            </div>
+            <div class="stat">
+              <span class="num">40 %</span>
+              <p>de la semana de un vendedor se va en vender. El resto es preparar, buscar y registrar.</p>
+              <span class="letter-link">M · Multiplicar</span>
+              <cite>Salesforce State of Sales 2026 · 4.050 vendedores</cite>
+            </div>
+            <div class="stat">
+              <span class="num">67 %</span>
+              <p>de los compradores B2B prefiere comprar sin hablar con un vendedor.</p>
+              <span class="letter-link">U · Ubicar</span>
+              <cite>Gartner · 646 compradores B2B, 2025</cite>
+            </div>
+            <div class="stat">
+              <span class="num">31 %</span>
+              <p>de los vendedores llegó a su cuota en 2024. El 69 % se quedó corto.</p>
+              <span class="letter-link">T · Tesis de valor</span>
+              <cite>Ebsta y Pavilion · 4,2 millones de oportunidades</cite>
+            </div>
+          </div>
+
+          <div class="proof reveal">
+            <div>
+              <h3>Empresas que ya trabajan con el sistema</h3>
+              <!-- Logos reales de clientes: a definir (hoy van como texto) -->
+              <p class="clients">
+                <span>Prisier</span><span>Eikon Digital</span><span>Liceo Boston</span><span>Fortia</span><span>OOH Redes Digitales</span>
+              </p>
+            </div>
+            <div>
+              <h3>Quién está detrás</h3>
+              <p>
+                <strong>Camilo Clavijo</strong> lideró ventas de LATAM en HubSpot y pasó por Google e IBM.
+                <strong>Mateo Folador</strong> construye la tecnología. Experiencia real vendiendo, antes que la IA.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Preguntas frecuentes ------------------------------------------- -->
+      <section class="section" id="preguntas" aria-labelledby="faq-title">
+        <div class="container faq-grid">
+          <div class="section-head reveal" style="margin-bottom: 0">
+            <span class="eyebrow">Preguntas frecuentes</span>
+            <h2 id="faq-title">Antes de calificar tu dominio.</h2>
+          </div>
+          <div class="faq reveal">
+            <details>
+              <summary>¿Qué revisa exactamente el calificador?</summary>
+              <p>
+                Lee tu página de inicio, tu robots.txt, tu llms.txt y tu mapa del sitio, y busca 27 señales repartidas en
+                las ocho letras: si dices para quién es, si muestras casos y cifras, si hay una ruta clara para agendar,
+                si tu sitio está conectado a un CRM y a una analítica, si las IA pueden leerte. Cada señal tiene puntos y
+                la lista completa está arriba, en la metodología.
+              </p>
+            </details>
+            <details>
+              <summary>¿Por qué me hacen ocho preguntas si ya revisaron mi sitio?</summary>
+              <p>
+                Porque tu sitio cuenta solo la mitad de la historia. Que tengas un formulario no dice si alguien hace
+                seguimiento el mismo día. Las ocho preguntas son las de Multiply, una por letra, y pesan la mitad de la
+                nota. Puedes saltarlas y ver el reporte solo con lo que vimos en el sitio.
+              </p>
+            </details>
+            <details>
+              <summary>¿Guardan mi información?</summary>
+              <p>
+                No. Para leer tu sitio usamos Jina Reader, un lector público que abre la página como lo haría un
+                navegador. Tus respuestas no salen de tu equipo: el reporte completo viaja dentro del enlace que copias,
+                así que solo lo ve quien tenga ese enlace.
+              </p>
+            </details>
+            <details>
+              <summary>¿Qué pasa si mi sitio no se deja leer?</summary>
+              <p>
+                Algunos sitios bloquean a los lectores automáticos con un control anti-bots. Si pasa, te lo decimos y la
+                nota sale solo de tus respuestas. Ojo: si tu sitio bloquea lectores, probablemente también bloquea a los
+                asistentes de IA con los que tus compradores ya investigan.
+              </p>
+            </details>
+            <details>
+              <summary>¿Qué tan exacta es la nota?</summary>
+              <p>
+                Es una lectura rápida, no un diagnóstico completo. Sirve para ver por dónde empezar. El diagnóstico de
+                ENSŌ entrevista a tu equipo, revisa tus datos y te compara con el mercado antes de proponer nada.
+              </p>
+            </details>
+            <details>
+              <summary>¿Y después del reporte?</summary>
+              <p>
+                Puedes arreglar por tu cuenta lo que dice «Qué arreglar primero». Si quieres que lo resolvamos juntos,
+                agenda una conversación: en ENSŌ acompañamos cuatro meses y los primeros resultados llegan en 60 días o
+                menos.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cierre ---------------------------------------------------------- -->
+      <section class="section closing" aria-labelledby="cierre-title">
+        <div class="container">
+          <div class="closing-box reveal">
+            <span class="eyebrow">Ventas sin humo. Resultados sin excusas.</span>
+            <h2 id="cierre-title">Tu sistema empieza por una letra.</h2>
+            <p>Califica tu dominio, encuentra tu cuello de botella y conversemos sobre cómo resolverlo en 60 días o menos.</p>
+            <div class="closing-actions">
+              <a class="btn btn-primary" href="#inicio" data-focus-domain>
+                Calificar mi dominio
+                <svg aria-hidden="true"><use href="#i-arrow" /></svg>
+              </a>
+              <a class="btn btn-secondary" href="https://beenso.com" data-agenda target="_blank" rel="noopener">Hablar con ENSŌ</a>
+            </div>
+            <span class="closing-word" aria-hidden="true">MULTIPLY</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year">2026</span> ENSŌ · Simplificar para multiplicar.</p>
+        <div class="footer-links">
+          <a href="https://beenso.com" target="_blank" rel="noopener">beenso.com</a>
+          <a href="mailto:camilo@camiloclavijo.com">camilo@camiloclavijo.com</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
